@@ -24,7 +24,7 @@ export default function EmbedPage() {
         <div className="glass-panel embed-wrapper">
              <div className="embed-header">
                 <div>
-                  <h2 className="embed-title">Apply Position</h2>
+                  <h2 className="embed-title">Apply for a Position</h2>
                   <p className="embed-subtitle">Join our growing team today.</p>
                 </div>
              </div>
